@@ -1,0 +1,3 @@
+import{R as r}from"./iframe-CFqLI1FY.js";import{I as a}from"./SearchIcon-BlpE_0-T.js";import{S as t}from"./SBPadding-Bm-Aq4VN.js";import"./preload-helper-PPVm8Dsz.js";const l={title:"Library/Icons/Search",component:a,parameters:{status:{type:"stable"}}},s=o=>r.createElement(t,null,r.createElement(a,{...o})),e=s.bind({});e.args={colourFill:"#111"};const d=["ExampleSearchIcon"];e.parameters={...e.parameters,docs:{...e.parameters?.docs,source:{originalSource:`args => <SBPadding>
+    <SearchIcon {...args} />
+  </SBPadding>`,...e.parameters?.docs?.source}}};export{e as ExampleSearchIcon,d as __namedExportsOrder,l as default};

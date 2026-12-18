@@ -1,0 +1,13 @@
+import{R as l}from"./iframe-CFqLI1FY.js";import{N as n}from"./NewsArticleFeaturedBlock-DtCrT1zQ.js";import{M as p}from"./MaxWidthContainer-KuaOS0m-.js";import{N as c}from"./NewsArticleFeaturedBlock.storydata-Be2E0_P1.js";import"./preload-helper-PPVm8Dsz.js";import"./LazyImage-DILuNXlC.js";import"./NewsArticleDate-DheEajaD.js";import"./dayjs.min-CgwRM6oG.js";import"./dayjs.min-u3zuoSR8.js";import"./DisplayDate-BLETtPT4.js";import"./Heading-C1UXcmlm.js";import"./Button-ClbXDnhY.js";import"./Row-Cz-kTwmN.js";import"./Column-CHlXdgxr.js";const W={title:"Library/Structure/News Article Featured Block",component:n,parameters:{status:{type:"stable"}}},e=m=>l.createElement(p,null,l.createElement(n,{...m})),r=e.bind({});r.args={articles:c,viewAllLink:"/"};const a=e.bind({});a.args={articles:[]};const t=e.bind({});t.args={articles:c,withoutTitle:!0,viewAllLink:""};const s=e.bind({});s.args={articles:c.slice(0,3)};const o=e.bind({});o.args={articles:c.slice(0,2)};const i=e.bind({});i.args={articles:c.slice(0,1)};const b=["ExampleNewsArticleFeaturedBlock","ExampleNoNewsArticleFeaturedBlock","ExampleNoTitleOrButton","Example3Articles","Example2Articles","Example1Article"];r.parameters={...r.parameters,docs:{...r.parameters?.docs,source:{originalSource:`args => <MaxWidthContainer>
+    <NewsArticleFeaturedBlock {...args} />
+  </MaxWidthContainer>`,...r.parameters?.docs?.source}}};a.parameters={...a.parameters,docs:{...a.parameters?.docs,source:{originalSource:`args => <MaxWidthContainer>
+    <NewsArticleFeaturedBlock {...args} />
+  </MaxWidthContainer>`,...a.parameters?.docs?.source}}};t.parameters={...t.parameters,docs:{...t.parameters?.docs,source:{originalSource:`args => <MaxWidthContainer>
+    <NewsArticleFeaturedBlock {...args} />
+  </MaxWidthContainer>`,...t.parameters?.docs?.source}}};s.parameters={...s.parameters,docs:{...s.parameters?.docs,source:{originalSource:`args => <MaxWidthContainer>
+    <NewsArticleFeaturedBlock {...args} />
+  </MaxWidthContainer>`,...s.parameters?.docs?.source}}};o.parameters={...o.parameters,docs:{...o.parameters?.docs,source:{originalSource:`args => <MaxWidthContainer>
+    <NewsArticleFeaturedBlock {...args} />
+  </MaxWidthContainer>`,...o.parameters?.docs?.source}}};i.parameters={...i.parameters,docs:{...i.parameters?.docs,source:{originalSource:`args => <MaxWidthContainer>
+    <NewsArticleFeaturedBlock {...args} />
+  </MaxWidthContainer>`,...i.parameters?.docs?.source}}};export{i as Example1Article,o as Example2Articles,s as Example3Articles,r as ExampleNewsArticleFeaturedBlock,a as ExampleNoNewsArticleFeaturedBlock,t as ExampleNoTitleOrButton,b as __namedExportsOrder,W as default};

@@ -1,0 +1,3 @@
+import{R as r}from"./iframe-CFqLI1FY.js";import{P as a}from"./PinIcon-CPr5EP-E.js";import{S as o}from"./SBPadding-Bm-Aq4VN.js";import"./preload-helper-PPVm8Dsz.js";const p={title:"Library/Icons/Pin",component:a,parameters:{status:{type:"stable"}}},s=t=>r.createElement(o,null,r.createElement(a,{...t})),e=s.bind({});e.args={colourFill:"#111"};const l=["ExampleHeartIcon"];e.parameters={...e.parameters,docs:{...e.parameters?.docs,source:{originalSource:`args => <SBPadding>
+    <PinIcon {...args} />
+  </SBPadding>`,...e.parameters?.docs?.source}}};export{e as ExampleHeartIcon,l as __namedExportsOrder,p as default};

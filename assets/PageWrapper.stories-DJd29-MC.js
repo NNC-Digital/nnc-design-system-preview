@@ -1,0 +1,3 @@
+import{R as e}from"./iframe-CFqLI1FY.js";import{P as a}from"./PageWrapper-JW8DW4VB.js";import{S as p}from"./SBPadding-Bm-Aq4VN.js";import"./preload-helper-PPVm8Dsz.js";const g={title:"Library/Structure/PageWrapper",component:a},o=t=>e.createElement(p,null,e.createElement(a,{...t})),r=o.bind({});r.args={colour:"grey"};const d=["ExamplePageWrapper"];r.parameters={...r.parameters,docs:{...r.parameters?.docs,source:{originalSource:`args => <SBPadding>
+    <PageWrapper {...args} />
+  </SBPadding>`,...r.parameters?.docs?.source}}};export{r as ExamplePageWrapper,d as __namedExportsOrder,g as default};

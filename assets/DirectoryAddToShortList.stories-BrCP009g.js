@@ -1,0 +1,5 @@
+import{R as e}from"./iframe-CFqLI1FY.js";import{D as t,a as i}from"./DirectoryAddToShortList-BGay2EcR.js";import{S as s}from"./SBPadding-Bm-Aq4VN.js";import"./preload-helper-PPVm8Dsz.js";import"./UseLocalStorage-Bcfy-GnW.js";import"./CloseIcon-CZz2PeSr.js";import"./HeartIcon-CyWaDmaw.js";const y={title:"Library/Directory/DirectoryAddToShortList",component:t,parameters:{status:{type:"beta"}}},a=o=>e.createElement(s,null,e.createElement(i,null,e.createElement(t,{...o}))),r=a.bind({});r.args={id:"abc111",name:"Service name",snippet:"West Northamptonshire Council is the single unitary council responsible for providing a range of public services to residents and businesses in the areas of Daventry,..."};const h=["ExampleDirectoryAddToShortList"];r.parameters={...r.parameters,docs:{...r.parameters?.docs,source:{originalSource:`args => <SBPadding>
+    <DirectoryShortListProvider>
+      <DirectoryAddToShortList {...args} />
+    </DirectoryShortListProvider>
+  </SBPadding>`,...r.parameters?.docs?.source}}};export{r as ExampleDirectoryAddToShortList,h as __namedExportsOrder,y as default};

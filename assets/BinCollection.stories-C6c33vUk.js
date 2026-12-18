@@ -1,0 +1,5 @@
+import{R as o}from"./iframe-CFqLI1FY.js";import{B as e}from"./BinCollection-CUGK-T-s.js";import{M as a}from"./MaxWidthContainer-KuaOS0m-.js";import{S as i}from"./SBPadding-Bm-Aq4VN.js";import"./preload-helper-PPVm8Dsz.js";import"./index-mTMjVKRY.js";import"./FormWithLine-DipJou0h.js";import"./FormButton-B6e2P04v.js";import"./DropDownSelect-C19A1s3o.js";import"./style-helpers-BQae9wJ6.js";import"./Heading-C1UXcmlm.js";import"./Input.styles-DOMvKMhF.js";import"./TextInput.styles-ZRCeGYlt.js";const S={title:"Library/Components/Bin Collection",component:e,parameters:{status:{type:"stable"}}},n=r=>o.createElement(i,null,o.createElement(a,null,o.createElement(e,{...r}))),t=n.bind({});t.args={title:"Enter your postcode for bin collection details",formError:!1};const h=["ExampleBinCollectionSearch"];t.parameters={...t.parameters,docs:{...t.parameters?.docs,source:{originalSource:`args => <SBPadding>
+    <MaxWidthContainer>
+      <BinCollection {...args} />
+    </MaxWidthContainer>
+  </SBPadding>`,...t.parameters?.docs?.source}}};export{t as ExampleBinCollectionSearch,h as __namedExportsOrder,S as default};

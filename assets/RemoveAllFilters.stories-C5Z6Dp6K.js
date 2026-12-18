@@ -1,0 +1,3 @@
+import{R as r}from"./iframe-CFqLI1FY.js";import{R as t}from"./RemoveAllFilters-DibhBWX3.js";import{S as s}from"./SBPadding-Bm-Aq4VN.js";import"./preload-helper-PPVm8Dsz.js";import"./url-helpers-CbDA5LzD.js";import"./Uri-B2IlS5h0.js";import"./NewsArticleFilterAccordionText-CnKYmjT5.js";const R={title:"Library/Components/Remove All Filters",component:t,parameters:{status:{type:"stable"}}},a=o=>r.createElement(s,null,r.createElement(t,{...o})),e=a.bind({}),g=["ExampleRemoveAllFilters"];e.parameters={...e.parameters,docs:{...e.parameters?.docs,source:{originalSource:`args => <SBPadding>
+    <RemoveAllFilters {...args} />
+  </SBPadding>`,...e.parameters?.docs?.source}}};export{e as ExampleRemoveAllFilters,g as __namedExportsOrder,R as default};

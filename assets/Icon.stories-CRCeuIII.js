@@ -1,0 +1,3 @@
+import{R as r}from"./iframe-CFqLI1FY.js";import{S as a}from"./Icon-CJSOExp7.js";import{S as t}from"./SBPadding-Bm-Aq4VN.js";import"./preload-helper-PPVm8Dsz.js";const i={title:"Library/Icons/YouTube",component:a,parameters:{status:{type:"stable"}}},s=o=>r.createElement(t,null,r.createElement(a,{...o})),e=s.bind({});e.args={colourFill:"#111"};const l=["ExampleIcon"];e.parameters={...e.parameters,docs:{...e.parameters?.docs,source:{originalSource:`args => <SBPadding>
+    <Icon {...args} />
+  </SBPadding>`,...e.parameters?.docs?.source}}};export{e as ExampleIcon,l as __namedExportsOrder,i as default};

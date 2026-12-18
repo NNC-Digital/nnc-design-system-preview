@@ -1,0 +1,3 @@
+import{R as r}from"./iframe-CFqLI1FY.js";import{L as a}from"./LoadingSpinner-Dl5U4FrZ.js";import{S as o}from"./SBPadding-Bm-Aq4VN.js";import"./preload-helper-PPVm8Dsz.js";const d={title:"Library/Components/Loading Spinner",component:a,parameters:{status:{type:"stable"}}},t=n=>r.createElement(o,null,r.createElement(a,{...n})),e=t.bind({});e.args={};const c=["ExampleLoadingSpinner"];e.parameters={...e.parameters,docs:{...e.parameters?.docs,source:{originalSource:`args => <SBPadding>
+    <LoadingSpinner {...args} />
+  </SBPadding>`,...e.parameters?.docs?.source}}};export{e as ExampleLoadingSpinner,c as __namedExportsOrder,d as default};

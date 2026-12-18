@@ -1,0 +1,3 @@
+import{R as t}from"./iframe-CFqLI1FY.js";import{I as r}from"./Input-Bp2OeEP5.js";import{S as s}from"./SBPadding-Bm-Aq4VN.js";import"./preload-helper-PPVm8Dsz.js";import"./Input.styles-DOMvKMhF.js";const d={title:"Library/Components/Input",component:r,parameters:{status:{type:"stable"}}},o=a=>t.createElement(s,null,t.createElement(r,{...a})),e=o.bind({});e.args={};const l=["Example"];e.parameters={...e.parameters,docs:{...e.parameters?.docs,source:{originalSource:`args => <SBPadding>
+    <Input {...args} />
+  </SBPadding>`,...e.parameters?.docs?.source}}};export{e as Example,l as __namedExportsOrder,d as default};

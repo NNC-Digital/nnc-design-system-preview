@@ -1,0 +1,3 @@
+import{R as o}from"./iframe-CFqLI1FY.js";import{I as r}from"./CloseIcon-CZz2PeSr.js";import{S as s}from"./SBPadding-Bm-Aq4VN.js";import"./preload-helper-PPVm8Dsz.js";const p={title:"Library/Icons/Close",component:r,parameters:{status:{type:"stable"}}},t=a=>o.createElement(s,null,o.createElement(r,{...a})),e=t.bind({});e.args={colourFill:"#111"};const d=["ExampleCloseIcon"];e.parameters={...e.parameters,docs:{...e.parameters?.docs,source:{originalSource:`args => <SBPadding>
+    <CloseIcon {...args} />
+  </SBPadding>`,...e.parameters?.docs?.source}}};export{e as ExampleCloseIcon,d as __namedExportsOrder,p as default};

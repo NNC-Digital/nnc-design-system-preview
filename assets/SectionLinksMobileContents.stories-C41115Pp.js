@@ -1,0 +1,5 @@
+import{R as t}from"./iframe-CFqLI1FY.js";import{S as i}from"./SectionLinksMobileContents-PWZwGWyF.js";import{P as a}from"./PageMain-BSLvUUin.js";import{M as s}from"./MaxWidthContainer-KuaOS0m-.js";import"./preload-helper-PPVm8Dsz.js";const d={title:"library/Structure/Section Links Mobile Contents",parameters:{status:{type:"stable"}}},r=n=>t.createElement(a,null,t.createElement(s,null,t.createElement(i,{...n})," Only viewable at mobile screen size or via the keyboard")),e=r.bind({});e.args={sectionLinksArray:[{title:"Your bins and rubbish",id:"your-bins-and-rubbish"},{title:"Street cleaning",id:"street-cleaning"},{title:"Business, commercial and clinical waste",id:"business-commercial-and-clinical-waste"}]};const p=["SectionLinksMobileContentsExample"];e.parameters={...e.parameters,docs:{...e.parameters?.docs,source:{originalSource:`args => <PageMain>
+    <MaxWidthContainer>
+      <SectionLinksMobileContents {...args} /> Only viewable at mobile screen size or via the keyboard
+    </MaxWidthContainer>
+  </PageMain>`,...e.parameters?.docs?.source}}};export{e as SectionLinksMobileContentsExample,p as __namedExportsOrder,d as default};

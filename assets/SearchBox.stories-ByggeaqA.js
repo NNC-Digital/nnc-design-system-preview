@@ -1,0 +1,11 @@
+import{R as m}from"./iframe-CFqLI1FY.js";import{S as i}from"./SearchBox-7_utqoTO.js";import{S as d}from"./SBPadding-Bm-Aq4VN.js";import{E as t}from"./SearchBox.storydata-ClJQgt8s.js";import{E as n}from"./CustomSearch.storydata-DNmpZ_8q.js";import"./preload-helper-PPVm8Dsz.js";import"./style-helpers-BQae9wJ6.js";import"./LazyImage-DILuNXlC.js";import"./Column-CHlXdgxr.js";import"./Row-Cz-kTwmN.js";import"./Button-ClbXDnhY.js";import"./Heading-C1UXcmlm.js";import"./CustomSearch-Df18Ttde.js";import"./Input-Bp2OeEP5.js";import"./Input.styles-DOMvKMhF.js";const I={title:"Library/Slices/SearchBox",component:i,parameters:{status:{type:"beta"}}},c=p=>m.createElement(d,null,m.createElement(i,{...p})),a=c.bind({});a.args=t;const r=c.bind({});r.args={...t,searchBoxLinkIsPrimary:!1};const e=c.bind({});e.args={...t,customSearch:{...n,hasHiddenLabel:!1}};const o=c.bind({});o.args={...t,imageLarge:null,imageSmall:null};const s=c.bind({});s.args={...t,searchBoxLink:null,customSearch:{...n,hasHiddenLabel:!1}};const _=["ExampleSearchBox","ExampleSearchBoxSecondaryLink","ExampleSearchBoxWithLabel","ExampleSearchBoxWithoutImage","ExampleSearchBoxWithoutLink"];a.parameters={...a.parameters,docs:{...a.parameters?.docs,source:{originalSource:`args => <SBPadding>
+    <SearchBox {...args} />
+  </SBPadding>`,...a.parameters?.docs?.source}}};r.parameters={...r.parameters,docs:{...r.parameters?.docs,source:{originalSource:`args => <SBPadding>
+    <SearchBox {...args} />
+  </SBPadding>`,...r.parameters?.docs?.source}}};e.parameters={...e.parameters,docs:{...e.parameters?.docs,source:{originalSource:`args => <SBPadding>
+    <SearchBox {...args} />
+  </SBPadding>`,...e.parameters?.docs?.source}}};o.parameters={...o.parameters,docs:{...o.parameters?.docs,source:{originalSource:`args => <SBPadding>
+    <SearchBox {...args} />
+  </SBPadding>`,...o.parameters?.docs?.source}}};s.parameters={...s.parameters,docs:{...s.parameters?.docs,source:{originalSource:`args => <SBPadding>
+    <SearchBox {...args} />
+  </SBPadding>`,...s.parameters?.docs?.source}}};export{a as ExampleSearchBox,r as ExampleSearchBoxSecondaryLink,e as ExampleSearchBoxWithLabel,o as ExampleSearchBoxWithoutImage,s as ExampleSearchBoxWithoutLink,_ as __namedExportsOrder,I as default};

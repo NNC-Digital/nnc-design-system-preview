@@ -1,0 +1,3 @@
+import{R as r}from"./iframe-CFqLI1FY.js";import{S as e}from"./Icon-Bvt20FQV.js";import{S as o}from"./SBPadding-Bm-Aq4VN.js";import"./preload-helper-PPVm8Dsz.js";const i={title:"Library/Icons/Instagram",component:e,parameters:{status:{type:"stable"}}},s=t=>r.createElement(o,null,r.createElement(e,{...t})),a=s.bind({});a.args={colourFill:"#111"};const l=["ExampleInstagramIcon"];a.parameters={...a.parameters,docs:{...a.parameters?.docs,source:{originalSource:`args => <SBPadding>
+    <Icon {...args} />
+  </SBPadding>`,...a.parameters?.docs?.source}}};export{a as ExampleInstagramIcon,l as __namedExportsOrder,i as default};

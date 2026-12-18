@@ -1,0 +1,3 @@
+import{R as r}from"./iframe-CFqLI1FY.js";import{L as a}from"./LinkIcon-qy1k0PoE.js";import{S as t}from"./SBPadding-Bm-Aq4VN.js";import"./preload-helper-PPVm8Dsz.js";const p={title:"Library/Icons/Link",component:a,parameters:{status:{type:"stable"}}},n=o=>r.createElement(t,null,r.createElement(a,{...o})),e=n.bind({});e.args={colourFill:"#111"};const l=["ExampleLinkIcon"];e.parameters={...e.parameters,docs:{...e.parameters?.docs,source:{originalSource:`args => <SBPadding>
+    <LinkIcon {...args} />
+  </SBPadding>`,...e.parameters?.docs?.source}}};export{e as ExampleLinkIcon,l as __namedExportsOrder,p as default};

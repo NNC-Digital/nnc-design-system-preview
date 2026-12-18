@@ -1,0 +1,3 @@
+import{R as r}from"./iframe-CFqLI1FY.js";import{S as a}from"./Icon-vnR5dP2W.js";import{S as o}from"./SBPadding-Bm-Aq4VN.js";import"./preload-helper-PPVm8Dsz.js";const p={title:"Library/Icons/X (Twitter)",component:a,parameters:{status:{type:"stable"}}},s=t=>r.createElement(o,null,r.createElement(a,{...t})),e=s.bind({});e.args={colourFill:"#111"};const l=["ExampleIcon"];e.parameters={...e.parameters,docs:{...e.parameters?.docs,source:{originalSource:`args => <SBPadding>
+    <Icon {...args} />
+  </SBPadding>`,...e.parameters?.docs?.source}}};export{e as ExampleIcon,l as __namedExportsOrder,p as default};
